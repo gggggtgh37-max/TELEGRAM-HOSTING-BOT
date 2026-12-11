@@ -29,7 +29,7 @@ import shlex
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # --- Configuration ---
-TOKEN = os.environ.get('BOT_TOKEN', '9181136432:AAFpcDFRG4uk_IJxw_mVSkX5YnYsIsyvqJo').strip()
+TOKEN = os.environ.get('BOT_TOKEN', '9011095188:AAEF3T0iFyjNIoALgIJJnVqUMYhG_37-4fM').strip()
 if not TOKEN:
     raise RuntimeError('Set BOT_TOKEN in your hosting environment before starting the bot.')
 OWNER_ID = 6328650912
